@@ -7,7 +7,7 @@ import numpy as np
 import sys
 
 # Load data
-data_path = sys.argv[1] if len(sys.argv) > 1 else 'AlgoB/market_data_3y.csv'
+data_path = sys.argv[1] if len(sys.argv) > 1 else 'AlgoB/market_data.csv'
 print(f"Loading data from {data_path}...")
 df = pd.read_csv(data_path, header=[0, 1], index_col=0, parse_dates=True)
 df.columns = ['_'.join(col).strip() for col in df.columns.values]
